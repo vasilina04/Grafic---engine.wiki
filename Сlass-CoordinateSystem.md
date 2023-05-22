@@ -1,4 +1,4 @@
-# Инициализация класса Cordinate_system
+# Инициализация класса CordinateSystem
 
 ``` python
 p = Point([1, 2, 3])
