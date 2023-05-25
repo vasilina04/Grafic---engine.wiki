@@ -23,9 +23,4 @@ a = Identifier.__generate__()
 a = Identifier()
 b = a.get_value()
 ```
-> Функция **set_value** - присваивает значение заданного идентификатора
 
-```python
-a = Identifier()
-b = a.set_value(123456)
-```
