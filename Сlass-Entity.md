@@ -17,7 +17,26 @@ entity = Entity(coordinate)
 ## Функции для класса Entity:
 
 > Функция **set_property** - устанавливает свойства для сущности
+```python
+a = Entity(cs)
+prop = "Coordinate"
+val = Point([1, 2, 3])
+a.set_property(prop, val)
+```
 
 > Функция **get_property** - устанавливает свойства для сущности
 
+```python
+a = Entity(cs)
+prop = "Coordinate"
+val = Point([1, 2, 3])
+a.get_property(prop)
+```
+
 > Функция **remove_property** - удаляет свойства сущности
+```python
+a = Entity(cs)
+prop = "Coordinate"
+val = Point([1, 2, 3])
+a.remove_property(prop)
+```
