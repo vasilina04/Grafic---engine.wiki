@@ -1,6 +1,6 @@
 **Game**- класс игры с базовой информацией
 
-## Инициализация class Entity
+## Инициализация class Game
 ```python
 point = Point([[0], [1], [0]])
 vecspace = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
@@ -27,5 +27,13 @@ a = Game(cs2, enlist)
 > Функция **exit** - выход из игры
 
 > Функция **get_entity_class** - создает и передает игровой класс сущностей с заданной системой координат
+```python
+game = Game(cs, enlist)
+game1 = game.get_entity_class()
+```
 
 > Функция **get_ray_class** - создает и передает игровой класс луча с заданной системой координат
+```python
+game = Game(cs, enlist)
+game1 = game.get_ray_class()
+```
