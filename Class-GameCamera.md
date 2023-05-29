@@ -2,6 +2,13 @@
 
 ## Инициализация class GameCamera
 ```python
+game = Game(cs, a)
+game_camera = game.get_camera_class()
+point = Point([0, 0, 0])
+fov = 120.0
+drawdist = 50.0
+position = Point([0, 2, 4])
+camera = game_camera(drawdist, fov, position)
 ```
 ***
 
