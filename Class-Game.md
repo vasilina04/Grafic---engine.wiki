@@ -8,14 +8,16 @@ cs = CoordinateSystem(point, vecspace)
 entity = Entity(cs)
 enlist = EntitiesList([entity])
 point2 = Point([1, 2, 3])
+e = EventSystem()
 cs2 = CoordinateSystem(point2, vecspace)
-a = Game(cs2, enlist)
+a = Game(cs2, e, enlist)
 ```
 ***
 
 Для которого определены следующие параметры:
 * cs - система координат 
 * entities - список сущностей
+* es - реализуемы события в данном экземпляре игры
 
 
 ## Функции для класса Game:
@@ -37,3 +39,6 @@ game1 = game.get_entity_class()
 game = Game(cs, enlist)
 game1 = game.get_ray_class()
 ```
+> Функция **get_event_system** - метод, возвращающий объект класса системы событий для данного экземпляра игры 
+
+> Функция **apply_configuration** - метод, применяющий параметры конфигурации файла в игре
