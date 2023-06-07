@@ -17,3 +17,6 @@ camera = game_camera(drawdist, fov, position)
 * vfov - вертикальный угол обзора объекта
 * draw_distance- дистанция прорисовки
 * look_at - точка обзора
+
+## Методы реализованные для класса GameCamera:
+> Функция **get_rays_matrix** - метод с помощью которого получаются все возможные лучи
